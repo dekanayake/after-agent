@@ -21,6 +21,7 @@ AfterAgent is a small local tool and plugin for [Claude Code](https://code.claud
 - [Privacy and storage](#privacy-and-storage)
 - [Limits](#limits)
 - [Development](#development)
+- [License](#license)
 
 ## Why
 
@@ -251,3 +252,7 @@ python3 -B -m unittest
 | `test_*.py`, `smoke_test.py` | Tests |
 
 Bug reports and ideas are welcome in [Issues](https://github.com/dekanayake/after-agent/issues). Please leave private paths and file contents out of reports.
+
+## License
+
+[Apache License 2.0](LICENSE)
