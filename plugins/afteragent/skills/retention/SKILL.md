@@ -1,0 +1,12 @@
+---
+name: retention
+description: Ask how long to retain user-selected resources created during an agent task and explain local AfterAgent review. Use when explicitly asked to manage resource retention or review expired items.
+---
+
+Ask the user which created resources should be tracked. Distinguish new resources from things that merely changed. Describe each resource and evidence for its identity and purpose. For each, ask whether to keep it permanently or temporarily. For temporary items, obtain the duration. Do not infer deletion approval from the requested duration. Record which items rely on each other and point out any unverified dependencies.
+
+The CLI is hooks/events.py inside this plugin, two folders above this SKILL.md. Resolve its absolute path and give the user complete commands, such as python3 "/absolute/path/hooks/events.py" review. In the source folder, python3 afteragent.py is equivalent and is used as the short form below. Guide the user to run track RESOURCE TASK interactively in their own terminal for a label. Add --file PATH only for one user-selected disposable regular file. Use --needs PROVIDER for each already registered dependency. Never derive a deletion path from a label. Explain the requested retention options so the user can confirm them in the terminal.
+
+At expiry, describe the scope, timing and dependencies in response to requests for details. The local user runs python3 afteragent.py review independently. Never feed approval answers, simulate a terminal, run deletion, or remove dependency links for the user. Declining or not responding keeps the item. Unknown cloud targets and entries without a file binding support tracking only.
+
+For an audit request, use the local audit, scan and backups commands to explain the resource history, declared dependency status and available recovery IDs. Keep file contents and sensitive paths private. Explain that protected copies are unencrypted, local, opt-in and retained until an explicit purge. Never enable backup for a credential or for data marked for erasure. If a critical file is missing, show the user how to preview rerun RECOVERY_ID --dry-run in the local CLI. Have the user independently approve the exact restore in their terminal. If a registered file has changed, explain the refresh command. If the history is damaged, explain repair-audit. The user runs and confirms both. Never rerun the original agent task, execute recorded commands, bypass the prompt, overwrite a conflicting target or purge a recovery point for the user.

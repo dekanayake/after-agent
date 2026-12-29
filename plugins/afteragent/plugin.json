@@ -1,0 +1,5 @@
+{
+  "name":"afteragent",
+  "description":"Local retention, consent, audit and file recovery for AfterAgent. No network or cloud actions.",
+  "version":"0.4.1"
+}

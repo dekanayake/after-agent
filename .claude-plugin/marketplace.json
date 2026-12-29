@@ -1,0 +1,9 @@
+{
+  "name": "afteragent-local",
+  "owner": {"name": "AfterAgent Local"},
+  "plugins": [{
+    "name": "afteragent",
+    "source": "./plugins/afteragent",
+    "description": "Local retention, consent, audit and file recovery for AfterAgent. No network or cloud actions."
+  }]
+}

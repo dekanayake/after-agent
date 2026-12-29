@@ -1,0 +1,9 @@
+{
+  "name": "afteragent-local",
+  "plugins": [{
+    "name": "afteragent",
+    "source": {"source":"local","path":"./plugins/afteragent"},
+    "policy": {"installation":"AVAILABLE","authentication":"ON_INSTALL"},
+    "category":"Productivity"
+  }]
+}
